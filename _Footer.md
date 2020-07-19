@@ -1,0 +1,1 @@
+![](http://borisbrodsky.com/wp-content/uploads/2020/07/iot-config3.gif)
