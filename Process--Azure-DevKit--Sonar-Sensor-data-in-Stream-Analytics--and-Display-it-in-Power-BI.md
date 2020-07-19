@@ -1,1 +1,1 @@
-![](http://borisbrodsky.com/wp-content/uploads/2020/07/iot-config.gif)
+![IMage](http://borisbrodsky.com/wp-content/uploads/2020/07/iot-config.gif)
