@@ -1,1 +1,1 @@
-Welcome to the mxchip-inventory-managment wiki!
+![](http://borisbrodsky.com/wp-content/uploads/2020/07/iot-config.gif)
