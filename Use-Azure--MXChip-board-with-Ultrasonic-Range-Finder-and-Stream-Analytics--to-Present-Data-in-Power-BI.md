@@ -41,16 +41,28 @@ In this tutorial, we will create three Azure components: IoT Hub, Stream Analyti
 
 
 ### Provision Stream Analytics 
+1. login to powerbi.com and select Workplaces and click on create new.
 
-1. Navigate to "IoTHubInput.json" file, under the StreamAnalytics folder and update its content as shown below. Select details of recently provisioned IoT Hub.
+2. Navigate to "IoTHubInput.json" file, under the StreamAnalytics folder and update its content as shown below. Select details of recently provisioned IoT Hub.
 
 ![](http://borisbrodsky.com/wp-content/uploads/2020/07/asa-configuration1-3.gif)
 
-2. Configure Power BI output. Open "powerBIoutput.json" file and update it with your Power BI details
+3. Configure Power BI output. Open "powerBIoutput.json" file and update it with your Power BI details
 
 ![](http://borisbrodsky.com/wp-content/uploads/2020/07/asa-configuration.gif)
 
-3. Deploy Stream Analytics to Azure subscription. Click F1 and type "**ASA: Submit to Azure**". Follow guided steps to provision the instance.
-4. Test deployment by executing Job locally. Navigate to the .asaql file, right-click and select "ASA: Start LOcal Run"
+4. Deploy Stream Analytics to Azure subscription. Click F1 and type "**ASA: Submit to Azure**". Follow guided steps to provision the instance.
+5. Test deployment by executing Job locally. Navigate to the .asaql file, right-click and select "ASA: Start LOcal Run"
 
 ![](http://borisbrodsky.com/wp-content/uploads/2020/07/asa_test.gif)
+
+### Configure Power BI
+
+1. Navigate to powerbi.com and select your Workspace. Navigate to Datasets and confirm that AzureIoTDataset is created.
+2. Navigate to Dashboards and click + on the upper part of the screen. Create new dashboard.
+3. Enter newly created dashboard and click + Add tile. Select Custom Streaming Data 
+
+![](http://borisbrodsky.com/wp-content/uploads/2020/07/powerbi-data-stream-1024x756.png)
+
+4. 
+
