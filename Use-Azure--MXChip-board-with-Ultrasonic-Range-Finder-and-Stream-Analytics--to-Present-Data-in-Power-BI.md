@@ -1,11 +1,18 @@
-In this tutorial, you'll learn how to connect MXChip Board(AZ3166) with Sonar sensor, cleanse data using ML of Stream Analytics, and display it in Power BI in a few simple steps.
+In this tutorial, you'll learn how to connect MXChip Board(AZ3166) with Ultrasonic Range Finder sensor, cleanse data using ML of Stream Analytics, and display it in Power BI in a few simple steps.
+
+In order to process and sanitize sonar sensor's data, which often comes with spikes or deeps, we are using on-board processing(by selecting an average of N number of measurements in the defined range) and ML algorithm, provided by Stream Analytics - [AnomalyDetection_SpikeAndDip ](https://docs.microsoft.com/en-us/stream-analytics-query/anomalydetection-spikeanddip-azure-stream-analytics). This OOB algorithm designed to catch temporary anomalies in the collection of events.
+
+The below GIF shows real-time stream data in Power BI. The green line represents sensor data, and black line shows data processed by Stream Analytics. As you can see, AnomalyDetection_SpikeAndDip algorithm handled abnormal spikes and deeps very nicely.
+
+![](http://borisbrodsky.com/wp-content/uploads/2020/07/asa_final-1.gif)
+
 
 ## You'll need:
 1. [Azure DevKit](https://microsoft.github.io/azure-iot-developer-kit/)
 2. Sonar Sensor. You'll need a sonar with analog output. I used [LV-MaxSonar-EZ1 Ultrasonic Range Finder](https://www.amazon.com/Maxbotix-MB1010-LV-MaxSonar-EZ1-Ultrasonic-Finder/dp/B00A7YGVJI)
 3. Azure Account and a small budget to run Stream Analytics.
 4. Breakout Board Adapter for AZ3166. I used [Keyestudio ](https://www.amazon.com/gp/product/B078NW5GZ8) board, but few other boards are available.
-
+5. Visual Studio Code with number of extensions. Please check this [guide](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-arduino-iot-devkit-az3166-get-started) for additional details
 ##  Hardware
 
 ![Image](http://borisbrodsky.com/wp-content/uploads/2020/07/board_map-1024x664.png)
@@ -13,6 +20,10 @@ In this tutorial, you'll learn how to connect MXChip Board(AZ3166) with Sonar se
 Connect breakout board to your sonar sensor as shown on the above diagram. I selected to use Analog input 5 that maps to connector 4 on Keyestudio board.
 
 ##  Software
+In this tutorial, we will create three Azure components: IoT Hub, Stream Analytics, and Power BI. We will deploy the provided code on az3166 device using VS Code.
+
+![](http://borisbrodsky.com/wp-content/uploads/2020/07/AzureIoT-e1595255244489.png)
+
 ###  Deploy Code and Provision Azure IoT Hub
 
 1. Update your device to the latest firmware version and connect it to the internet. Please follow this [link](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-arduino-iot-devkit-az3166-get-started).
