@@ -62,7 +62,11 @@ In this tutorial, we will create three Azure components: IoT Hub, Stream Analyti
 2. Navigate to Dashboards and click + on the upper part of the screen. Create new dashboard.
 3. Enter newly created dashboard and click + Add tile. Select Custom Streaming Data 
 
-![](http://borisbrodsky.com/wp-content/uploads/2020/07/powerbi-data-stream-1024x756.png)
+![](http://borisbrodsky.com/wp-content/uploads/2020/07/powerbi-data-stream-1024x660.png)
 
-4. 
+4. Select Streaming dataset from the list and create streaming tile as shown:
 
+![](http://borisbrodsky.com/wp-admin/admin-ajax.php?action=imgedit-preview&_ajax_nonce=fdb2f3f6b4&postid=734&rand=42614)
+
+
+Done!
